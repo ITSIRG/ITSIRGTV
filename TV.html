@@ -570,7 +570,7 @@
     let favorites = new Set(JSON.parse(localStorage.getItem("iptv_favs") || "[]"));
     let hiddenChannels = new Set(JSON.parse(localStorage.getItem("iptv_hidden") || "[]"));
 
-    const FALLBACK_LOGO = "https://shobbdlko.github.io/INDIANIPTV/TV.png";
+    const FALLBACK_LOGO = "./TV.png";
 
     /* ================= RIGHT-SIDE OVERLAY AUTO-HIDE LOGIC ================= */
     function scheduleAutoHide(delay = AUTO_HIDE_DELAY) {
